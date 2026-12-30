@@ -10,7 +10,7 @@ Four years in IT, based in Da Nang, Vietnam.
 |---|---|
 | Servers and hosting | Ubuntu VPS, Docker, reverse proxies, cPanel, Cloudflare |
 | Code | Node.js, TypeScript, Python, Bash, SQL, Next.js, React, WordPress, Electron |
-| AWS and DevOps (junior level) | GitHub Actions; learning EC2, S3, IAM, Lambda, Terraform, Ansible |
+| AWS and DevOps (junior level) | GitHub Actions, EC2, S3, IAM, Lambda, Terraform, Ansible |
 | Security | Firewalls, two-factor sign-in, SPF, DKIM, DMARC |
 | Monitoring | Grafana, Prometheus, Loki, Telegram alerts |
 | Office network | MikroTik, VLANs, WireGuard, UniFi |
